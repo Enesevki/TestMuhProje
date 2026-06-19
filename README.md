@@ -154,21 +154,7 @@ Test calistirma yollari:
 - Test metodunun ustunde cikan `Run Test` butonu
 - VS Code Testing panelinden ilgili testi secmek
 
-## Debug Nasil Yapilir?
 
-Debug, test calisirken kodu satir satir durdurup incelemektir.
-
-1. Test dosyasini ac.
-2. Ornegin `PostsApiRegressionTest.java` icinde POST testindeki su satira breakpoint koy:
-
-```java
-PostRequest request = new PostRequest(...)
-```
-
-3. Test metodunun ustundeki `Debug Test` butonuna bas.
-4. Kod breakpoint'te durunca VS Code sol tarafta degiskenleri gosterir.
-5. `request` degiskenini acarak `title`, `body`, `userId` degerlerini gorebilirsin.
-6. `Step Over` ile satir satir ilerleyebilirsin.
 
 Ilk etapta en faydali debug noktasi POST testleridir, cunku request body'nin nasil olustugunu burada net gorursun.
 
